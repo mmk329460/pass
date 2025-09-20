@@ -1,0 +1,26 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  padding: 10vw;
+  margin: 0;
+}
+
+#main, .h{
+width: 70%;
+max-width: 400px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+margin: 0vw;
+padding: 0;
+font-size: 5vw;
+
+}
+.n{
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+}
